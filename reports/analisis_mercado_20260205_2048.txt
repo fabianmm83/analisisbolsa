@@ -1,0 +1,49 @@
+REPORTE DE ANÁLISIS DE MERCADO
+Fecha: 05/02/2026 20:48:12
+============================================================
+
+ALSEA.MX - Grupo Alsea
+  Precio: $53.34
+  RSI: 51.0
+  Tendencia: ALCISTA
+  Recomendación: CAUTELA
+  Señales:
+    • TENDENCIA_ALCISTA: SMA20 > SMA50 - Mercado alcista
+    • ALTO_VOLUMEN: Volumen alto: 1,490,679 acciones
+
+BIMBOA.MX - Grupo Bimbo
+  Precio: $63.23
+  RSI: 55.2
+  Tendencia: BAJISTA
+  Recomendación: CAUTELA
+  Señales:
+    • TENDENCIA_BAJISTA: SMA20 < SMA50 - Cautela
+    • ALTO_VOLUMEN: Volumen alto: 2,449,283 acciones
+
+NAFTRAC.MX - ETF Naftrac
+  Precio: $68.27
+  RSI: 56.9
+  Tendencia: BAJISTA
+  Recomendación: CAUTELA
+  Señales:
+    • TENDENCIA_BAJISTA: SMA20 < SMA50 - Cautela
+    • ALTO_VOLUMEN: Volumen alto: 3,329,142 acciones
+
+WALMEX.MX - Walmart México
+  Precio: $56.54
+  RSI: 35.8
+  Tendencia: ALCISTA
+  Recomendación: CAUTELA
+  Señales:
+    • TENDENCIA_ALCISTA: SMA20 > SMA50 - Mercado alcista
+    • ALTO_VOLUMEN: Volumen alto: 25,239,330 acciones
+
+GFNORTEO.MX - Grupo Financiero
+  Precio: $200.58
+  RSI: 68.9
+  Tendencia: BAJISTA
+  Recomendación: CAUTELA
+  Señales:
+    • TENDENCIA_BAJISTA: SMA20 < SMA50 - Cautela
+    • ALTO_VOLUMEN: Volumen alto: 5,679,589 acciones
+
